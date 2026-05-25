@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">Адаптация интерфейсов</string>
+    <string name="admin_email">accessibility@nstu.ru</string>
+    <string name="requests_title">Заявки на адаптацию</string>
+    <string name="create_request">Создать заявку</string>
+    <string name="request_details">Детали заявки</string>
+    <string name="requests_map">Карта заявок</string>
+    <string name="help_title">Справка</string>
+    <string name="help_categories_title">Категории пользователей</string>
+    <string name="help_low_vision_title">Слабовидящие пользователи</string>
+    <string name="help_low_vision_text">- увеличенный размер шрифта;\n- контрастные цвета текста и фона;\n- явные состояния кнопок и ссылок.</string>
+    <string name="help_elderly_title">Пожилые пользователи</string>
+    <string name="help_elderly_text">- крупные кнопки и простая навигация;\n- короткие инструкции рядом с действиями;\n- минимум перегруженных экранов.</string>
+    <string name="help_motor_title">Пользователи с моторными ограничениями</string>
+    <string name="help_motor_text">- увеличенные области нажатия;\n- больше расстояния между элементами;\n- поддержка клавиатурной навигации и фокуса.</string>
+    <string name="help_cognitive_title">Пользователи с когнитивными особенностями</string>
+    <string name="help_cognitive_text">- простые формулировки;\n- один основной сценарий на экране;\n- понятные ошибки и подсказки.</string>
+    <string name="filter_all">Все заявки</string>
+    <string name="filter_new">Новые</string>
+    <string name="filter_in_progress">В работе</string>
+    <string name="filter_resolved">Решенные</string>
+    <string name="open_map">Открыть карту</string>
+    <string name="open_help">Справка</string>
+    <string name="about_app">О приложении</string>
+    <string name="empty_requests">Заявок пока нет</string>
+    <string name="progress_title">Прогресс обработки</string>
+    <string name="progress_empty">Нет заявок для расчета прогресса</string>
+    <string name="save_request">Сохранить заявку</string>
+    <string name="save_status">Сохранить статус</string>
+    <string name="write_email">Написать на почту</string>
+    <string name="open_site">Открыть сайт</string>
+    <string name="field_title">Название</string>
+    <string name="field_description">Описание проблемы</string>
+    <string name="field_site">URL сайта</string>
+    <string name="field_email">Почта ответственного</string>
+    <string name="field_location">Точка на карте</string>
+    <string name="field_user_category">Категория пользователей</string>
+    <string name="field_problem_type">Тип проблемы</string>
+    <string name="field_priority">Приоритет</string>
+    <string name="field_status">Статус</string>
+    <string name="required_fields_error">Заполните название, описание и почту</string>
+    <string name="point_required_error">Выберите точку на карте</string>
+    <string name="request_saved">Заявка сохранена</string>
+    <string name="status_saved">Статус обновлен</string>
+    <string name="email_error">Не найдено приложение для отправки почты</string>
+    <string name="email_subject">заявка на адаптацию</string>
+    <string name="email_body">здравствуйте, пишу по поводу заявки на адаптацию</string>
+    <string name="mapkit_key_missing">Добавьте MAPKIT_API_KEY в local.properties, чтобы открыть карту</string>
+    <string name="mapkit_key_missing_title">Ключ Яндекс Карт не задан</string>
+    <string name="map_empty">Нет заявок с координатами</string>
+    <string name="select_point_on_map">Выберите точку на карте</string>
+    <string name="choose_point_on_map">Выбрать точку на карте</string>
+    <string name="change_point_on_map">Изменить точку на карте</string>
+    <string name="point_not_selected">Точка не выбрана</string>
+    <string name="selected_point_format">Координаты: %1$.6f, %2$.6f</string>
+    <string name="about_text">Прототип системы администрирования заявок по адаптации веб-интерфейсов для разных категорий пользователей.</string>
+
+    <string-array name="user_categories">
+        <item>Слабовидящие</item>
+        <item>Пожилые</item>
+        <item>Пользователи с моторными ограничениями</item>
+        <item>Пользователи с когнитивными особенностями</item>
+        <item>Обычные пользователи</item>
+    </string-array>
+
+    <string-array name="problem_types">
+        <item>Низкий контраст</item>
+        <item>Мелкий шрифт</item>
+        <item>Сложная навигация</item>
+        <item>Маленькие области нажатия</item>
+        <item>Непонятные тексты и подсказки</item>
+    </string-array>
+
+    <string-array name="priorities">
+        <item>Низкий</item>
+        <item>Средний</item>
+        <item>Высокий</item>
+    </string-array>
+
+    <string-array name="request_statuses">
+        <item>Новая</item>
+        <item>В работе</item>
+        <item>Решена</item>
+    </string-array>
+</resources>
